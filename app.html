@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conduce Fácil · Descarga la app</title>
+<meta name="description" content="Más de 1.100 preguntas y simulacros como el examen real. Gratis en Google Play.">
+<meta property="og:title" content="Conduce Fácil · La app para el teórico"><meta property="og:image" content="https://mehdik34000.github.io/conduce-facil-legal/icono.png">
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:460px;text-align:center;padding-top:36px}
+.ic{width:104px;height:104px;border-radius:24px;box-shadow:0 0 0 2px rgba(250,204,21,.5)}
+h1{font-size:1.85rem;line-height:1.15;margin:.6em 0 .3em}
+h1 span{background:var(--acc);color:#111315;padding:0 6px;border-radius:6px}
+.btn{display:block;width:100%;box-sizing:border-box;margin-top:22px;padding:19px 16px;border:0;border-radius:16px;background:var(--acc);color:#111315;font:800 1.2rem/1.2 system-ui,Roboto,sans-serif;text-decoration:none}
+.card{text-align:left;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:26px}
+.card p{margin:0 0 8px}.card ol{margin:0;padding-left:1.3em}.card li{margin:.45em 0}
+.dots{display:inline-block;padding:0 9px;border-radius:8px;background:var(--line);font-weight:800;letter-spacing:2px}
+.pie{margin-top:30px}.pie a{color:inherit}
+.ios{display:none}body.es-ios .android{display:none}body.es-ios .ios{display:block}
+</style></head><body><main>
+<img class="ic" src="icono.png" alt="Conduce Fácil">
+<h1>Practica el teórico con <span>Conduce Fácil</span></h1>
+<p class="muted">Más de 1.100 preguntas, simulacros como el examen real y las trampas explicadas.</p>
+
+<div class="android">
+ <a class="btn" href="intent://details?id=com.conducefacil.app#Intent;scheme=market;package=com.android.vending;end">Descargar gratis</a>
+ <div class="card">
+  <p><b>¿No se abre Google Play?</b></p>
+  <ol>
+   <li>Pulsa <span class="dots">···</span> arriba a la derecha.</li>
+   <li>Elige <b>Abrir en el navegador</b>.</li>
+   <li>Vuelve a pulsar <b>Descargar gratis</b>.</li>
+  </ol>
+ </div>
+</div>
+
+<div class="ios card">
+ <p><b>De momento, la app está solo para Android.</b></p>
+ <p style="margin:0">En nuestro perfil tienes test nuevos cada semana 💛</p>
+</div>
+
+<p class="muted pie">App independiente, no afiliada a la DGT.<br><a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a></p>
+</main><script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.className='es-ios';
+else if(/Android/.test(navigator.userAgent)){/* ouverture automatique de Google Play ; dans une iframe pour garder la page si le navigateur refuse */
+var f=document.createElement('iframe');f.style.display='none';f.src=document.querySelector('.btn').href;document.body.appendChild(f)}</script></body></html>
