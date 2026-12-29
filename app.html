@@ -37,4 +37,6 @@ h1 span{background:var(--acc);color:#111315;padding:0 6px;border-radius:6px}
 </div>
 
 <p class="muted pie">App independiente, no afiliada a la DGT.<br><a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a></p>
-</main><script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.className='es-ios'</script></body></html>
+</main><script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.className='es-ios';
+else if(/Android/.test(navigator.userAgent)){/* ouverture automatique de Google Play ; dans une iframe pour garder la page si le navigateur refuse */
+var f=document.createElement('iframe');f.style.display='none';f.src=document.querySelector('.btn').href;document.body.appendChild(f)}</script></body></html>
