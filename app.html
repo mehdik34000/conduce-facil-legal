@@ -1,7 +1,7 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conduce Fácil · Descarga la app</title>
 <meta name="description" content="Más de 1.100 preguntas y simulacros como el examen real. Gratis en Google Play.">
-<meta property="og:title" content="Conduce Fácil · La app para el teórico"><meta property="og:image" content="https://mehdik34000.github.io/conduce-facil-legal/icono.png">
+<meta property="og:description" content="Más de 1.100 preguntas y simulacros como el examen real."><meta property="og:title" content="Conduce Fácil · La app para el teórico"><meta property="og:image" content="https://mehdik34000.github.io/conduce-facil-legal/icono.png">
 <link rel="stylesheet" href="style.css">
 <style>
 main{max-width:460px;text-align:center;padding-top:36px}
@@ -13,6 +13,11 @@ h1 span{background:var(--acc);color:#111315;padding:0 6px;border-radius:6px}
 .card p{margin:0 0 8px}.card ol{margin:0;padding-left:1.3em}.card li{margin:.45em 0}
 .dots{display:inline-block;padding:0 9px;border-radius:8px;background:var(--line);font-weight:800;letter-spacing:2px}
 .pie{margin-top:30px}.pie a{color:inherit}
+.tt{display:none}body.es-tiktok .tt{display:block}body.es-tiktok .android{display:none}
+.tt .card{border:3px solid var(--acc);font-size:1.12rem}
+.busca{display:block;margin-top:8px;padding:12px 14px;border-radius:12px;background:var(--line);font-weight:800;text-align:center}
+.flecha{position:fixed;top:4px;right:16px;font-size:2.4rem;line-height:1;font-weight:800;animation:s 1s ease-in-out infinite alternate}
+@keyframes s{to{transform:translateY(8px)}}
 .ios{display:none}body.es-ios .android{display:none}body.es-ios .ios{display:block}
 </style></head><body><main>
 <img class="ic" src="icono.png" alt="Conduce Fácil">
@@ -31,12 +36,32 @@ h1 span{background:var(--acc);color:#111315;padding:0 6px;border-radius:6px}
  </div>
 </div>
 
+<div class="tt">
+ <div class="flecha" aria-hidden="true">↑</div>
+ <div class="card">
+  <p><b>Para instalarla gratis:</b></p>
+  <ol>
+   <li>Pulsa <span class="dots">···</span> arriba a la derecha.</li>
+   <li>Elige <b>Abrir en el navegador</b>.</li>
+  </ol>
+ </div>
+ <div class="card">
+  <p><b>O búscala en Google Play:</b></p>
+  <span class="busca">conduce facil dgt</span>
+ </div>
+</div>
+
 <div class="ios card">
  <p><b>De momento, la app está solo para Android.</b></p>
  <p style="margin:0">En nuestro perfil tienes test nuevos cada semana 💛</p>
 </div>
 
 <p class="muted pie">App independiente, no afiliada a la DGT.<br><a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a></p>
-</main><script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.className='es-ios';
-else if(/Android/.test(navigator.userAgent)){/* ouverture automatique de Google Play ; dans une iframe pour garder la page si le navigateur refuse */
-var f=document.createElement('iframe');f.style.display='none';f.src=document.querySelector('.btn').href;document.body.appendChild(f)}</script></body></html>
+</main><script>
+var ua=navigator.userAgent,b=document.body;
+if(/iPhone|iPad|iPod/.test(ua))b.className='es-ios';
+/* TikTok bloquea la apertura de Google Play: mostramos cómo salir de su navegador */
+else if(/tiktok|musical_ly|trill|bytedance|bytelocale/i.test(ua))b.className='es-tiktok';
+else if(/Android/.test(ua))addEventListener('load',function(){setTimeout(function(){location.href=document.querySelector('.btn').href},50)});
+else location.replace('https://play.google.com/store/apps/details?id=com.conducefacil.app');
+</script></body></html>
